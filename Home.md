@@ -13,9 +13,8 @@ Welcome to the TSSV wiki!
 |2rw|Port A/B out is X when A/B read and write simultaneously|Port A/B out is old value when A/B read and write simultaneously|
 |2rw with mask|Port A bit[n] out is X when A bit[n] read and write simultaneously|Port A bit[n] out is old value when A bit[n] read and write simultaneously|
 
-
-dual port write conflict case:
+* dual port write conflict case:
 Port A/B out is X when A and B write at the same address regardless read behavior
-
-dual port write conflict with mask case:
+* dual port write conflict with mask case:
 Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address regardless read behavior
+* WriteBeforeRead (Write Through) behavior is not supported as this behavior can be achieved outside SRAM macro

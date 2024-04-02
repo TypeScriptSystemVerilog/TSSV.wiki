@@ -7,6 +7,7 @@ Welcome to the TSSV wiki!
 |-----|------------|------------|
 |     |undefOnWrite|readBeforeWrite|
 |1rw  |out is X when read/write simultaneously|out is old value when read/write simultaneously|
+|1rw with mask|out bit[n] is X when read/write simultaneously, other bits are old value|out is always old value when read/write simultaneously regardless mask bit|
 |1r_1w|A out is X when A read and B write at the same address|A out is old value when A read and B write at the same address|
 |1r_1w with mask|Port A bit[n] out is X when A bit[n] read and write simultaneously|Port A bit[n] out is old value when A bit[n] read and write simultaneously|
 |2rw|Port A/B out is X when A/B read and write simultaneously|Port A/B out is old value when A/B read and write simultaneously|

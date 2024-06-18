@@ -18,3 +18,6 @@ Port A/B out is X when A and B write at the same address regardless read behavio
 * dual port write conflict with mask case:
 Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address regardless read behavior
 * WriteBeforeRead (Write Through) behavior is not supported as this behavior can be achieved outside SRAM macro
+
+
+

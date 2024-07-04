@@ -1,5 +1,8 @@
 Welcome to the TSSV wiki!
 
+## TypeDoc API Documentation
+
+API documentation auto-generated with TypeDoc: https://typescriptsystemverilog.github.io/TSSV/
 
 ## SRAM Summary
 

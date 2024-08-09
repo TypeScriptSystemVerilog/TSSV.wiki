@@ -61,7 +61,7 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 |rm||Round toward negative infinity.|
 |rz||Round toward zero.|
 |rn||Round toward nearest even.|
-|rna|Round toward nearest and tie away from zero.|
+|rna||Round toward nearest and tie away from zero.|
 
 ## addSaturate
 
@@ -75,7 +75,7 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 
 |Mode|Default|Description|
 |----|-------|-----------|
-|simple||Leave the highest value available for lower amount of bits.|
+|simple|yes|Leave the highest value available for lower amount of bits.|
 |balanced||Have the same maximum and minimum magnitude for the values.|
 |none||No saturation, bits will be cut off.|
 
@@ -119,6 +119,17 @@ Call either addMultiplier, addAdder, and addSubtractor.
 |---------|--------------|----|-----------|
 |io|in|Array of string/Sig/Expr|Inputs for the multiplexer, signals to be used or selected.|
 ||sel|string/Sig/Expr|The signal to be used to select cases in the multiplexer.|
-|default|string/Sig/Expr|default signal or expression to be slected if a case isn't met.|
+|default|string/Sig/Expr||default signal or expression to be selected if a case isn't met.|
 
+## XML interface Build Tool
 
+Called by this chain of commands:
+
+```
+npx tsc
+node out/src/tools/xml_interface_build.js  <xml path> <output path>
+```
+
+Converts XML AMBA interface into a TSSV interface class.
+
+Various interfaces can be found at [this directory](~/TSSV/ts/src/interfaces/AMBA).

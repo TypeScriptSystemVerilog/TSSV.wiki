@@ -142,4 +142,14 @@ Example use and more information can be found [here](../tree/main/ts/test/module
 
 ## Control Registers Block
 
-The code can be found [here](https://typescriptsystemverilog.github.io/TSSV/classes/core_Registers.RegisterBlock.html)
+The pages description can be found [here](https://typescriptsystemverilog.github.io/TSSV/classes/core_Registers.RegisterBlock.html). This has two wavedrom diagrams to show some example output.
+
+This file has the functionality of instantiating a register block with memory and register modules which are either read only (RO), write only (WO), read/write (RW), RAM, or ROM. These registers receive input from an address decoder and write out to a read multiplexer. Read and write operations will be called on this control register.
+
+Test cases can be found [here](../tree/main/ts/test/testRegisters.ts)
+
+## CPU Convert Tool
+
+This tool converts third party sram instantiations into TSSV sram libraries, along with producing json and csv files describing the srams found in various types of files.
+
+A more thorough explanation can be found [here](../tree/main/ts/src/tools/convert/README.md).

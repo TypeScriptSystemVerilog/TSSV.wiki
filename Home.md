@@ -142,4 +142,4 @@ Example use and more information can be found [here](../tree/main/ts/test/module
 
 ## Control Registers Block
 
-The code can be found [here](../tree/main/ts/src/core/Registers.ts
+The code can be found [here](https://typescriptsystemverilog.github.io/TSSV/classes/core_Registers.RegisterBlock.html)

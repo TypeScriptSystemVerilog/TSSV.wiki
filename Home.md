@@ -112,6 +112,8 @@ Multiply test cases can be found [here](../tree/main/ts/test/test_addMultiplier.
 ||outputs|Array of string or Sig|A list of the outputs of the always block.|
 |body||string|Verilog body of the always block.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addSequentialAlways.ts).
+
 ## addCombAlways
 
 |Parameter|Sub Parameters|Type|Description|
@@ -120,12 +122,16 @@ Multiply test cases can be found [here](../tree/main/ts/test/test_addMultiplier.
 ||outputs|Array of string or Sig|A list of the outputs of the always block.|
 |body||string|Verilog body of the always block.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addCombAlways.ts).
+
 ## addAssign
 
 |Parameter|Sub Parameters|Type|Description|
 |---------|--------------|----|-----------|
 |io|in|Expr|Input expression to be assigned to a variable.|
 ||out|string/Sig|Signal to be assigned to.|
+
+Test cases can be found [here](../tree/main/ts/test/test_addAssign.ts).
 
 ## addMux
 
@@ -134,6 +140,8 @@ Multiply test cases can be found [here](../tree/main/ts/test/test_addMultiplier.
 |io|in|Array of string/Sig/Expr|Inputs for the multiplexer, signals to be used or selected.|
 ||sel|string/Sig/Expr|The signal to be used to select cases in the multiplexer.|
 |default|string/Sig/Expr||default signal or expression to be selected if a case isn't met.|
+
+Test cases can be found [here](../tree/main/ts/test/test_addMux.ts).
 
 ## XML interface Build Tool
 

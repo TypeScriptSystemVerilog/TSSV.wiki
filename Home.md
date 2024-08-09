@@ -138,4 +138,8 @@ Various interfaces can be found at [this directory](../tree/main/ts/src/interfac
 
 Way to instantiate IpXact Components in TSSV.
 
-Example use can be found [here](../tree/main/ts/test/modules/IpxactComponent/README.md)
+Example use and more information can be found [here](../tree/main/ts/test/modules/IpxactComponent/README.md).
+
+## Control Registers Block
+
+The code can be found [here](../tree/main/ts/src/core/Registers.ts

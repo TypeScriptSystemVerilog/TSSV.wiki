@@ -33,4 +33,30 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 |createMissing|boolean|Whether or not to create missing variables that are not provided in bindings.|
 |autoWidthExtension|boolean|Mode to automatically extend signal width to width parameter if the signal width is smaller.|
 
+## addRegister
+
+|Parameter|Sub Parameters|Optional|Type|Description|
+|---------|--------------|--------|----|-----------|
+|io|d|no|string/Sig/Expr|The d signal of a register, also known as the input to be delayed.|
+||clk|no|string/Sig|The clock input of the register.|
+||reset|yes|string/Sig|The reset input of the register.|
+||resetVal|yes|bigint|The value the register holds until the reset is high.|
+||en|yes|string/Sig/Expr|The enable input of the register.|
+||q|yes|string/Sig|The q or output of the register. If not declared a q will be created.|
+
+## addRound
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|in|string/Sig|Input to be rounded.|
+||out|string/Sig|Output that is the rounded input|
+||rShift|string/Sig/number|Either a signal or constant to determine how much the input is to be shifted to the right bitwise.|
+|roundMode||string|Specific mantissa rounding modes. Modes will be explained below.|
+
+### Roudning Modes
+
+|Mode|Default|Description|
+|----|-------|-----------|
+|rp|yes|Round toward positive infinity.|
+|rm||Round toward negative infinity.|
 

@@ -133,3 +133,9 @@ node out/src/tools/xml_interface_build.js  <xml path> <output path>
 Converts XML AMBA interface into a TSSV interface class.
 
 Various interfaces can be found at [this directory](../tree/main/ts/src/interfaces/AMBA) These were generated using this tool.
+
+## IpXactComponent
+
+Way to instantiate IpXact Components in TSSV.
+
+Example use can be found at 

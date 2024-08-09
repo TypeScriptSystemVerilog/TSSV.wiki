@@ -33,6 +33,8 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 |createMissing|boolean|Whether or not to create missing variables that are not provided in bindings.|
 |autoWidthExtension|boolean|Mode to automatically extend signal width to width parameter if the signal width is smaller.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addSubmodule.ts).
+
 ## addRegister
 
 |Parameter|Sub Parameters|Optional|Type|Description|

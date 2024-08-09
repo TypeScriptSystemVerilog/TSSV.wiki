@@ -132,4 +132,4 @@ node out/src/tools/xml_interface_build.js  <xml path> <output path>
 
 Converts XML AMBA interface into a TSSV interface class.
 
-Various interfaces can be found at [this directory](../tree/main/ts) These were generated using this tool.
+Various interfaces can be found at [this directory](../tree/main/ts/src/interfaces/AMBA) These were generated using this tool.

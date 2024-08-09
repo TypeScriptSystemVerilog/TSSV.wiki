@@ -28,7 +28,7 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 |---------|----|-----------|
 |instanceName|string|The name that will be given to the submodule in the verilog output.|
 |submodule|Module|The TSSV module which will converted to verilog code and inserted into the output program.|
-|bindings|Record<string, string, Sig> | bigint>|A list of each module parameter and what will be bound to that parameter.|
+|bindings|Record<string, string, Sig, bigint>|A list of each module parameter and what will be bound to that parameter.|
 |autobind|boolean|Whether or not to automatically bind parameters instead of being manually binded in the bindings parameter.|
 |createMissing|boolean|Whether or not to create missing variables that are not provided in bindings.|
 |autoWidthExtension|boolean|Mode to automatically extend signal width to width parameter if the signal width is smaller.|

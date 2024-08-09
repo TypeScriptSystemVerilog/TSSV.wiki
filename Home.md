@@ -53,10 +53,12 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 ||rShift|string/Sig/number|Either a signal or constant to determine how much the input is to be shifted to the right bitwise.|
 |roundMode||string|Specific mantissa rounding modes. Modes will be explained below.|
 
-### Roudning Modes
+### Rounding Modes
 
 |Mode|Default|Description|
 |----|-------|-----------|
 |rp|yes|Round toward positive infinity.|
 |rm||Round toward negative infinity.|
-
+|rz||Round toward zero.|
+|rn||Round toward nearest even.|
+|rna|Round toward nearest and tie away from zero.|

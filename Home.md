@@ -98,7 +98,9 @@ Call either addMultiplier, addAdder, and addSubtractor.
 |||result|string/Sig|The result of doing an operation on the two inputs, if not provided one will be created.|
 
 Add test cases can be found [here](../tree/main/ts/test/test_addAdder.ts).
+
 Subtract test cases can be found [here](../tree/main/ts/test/test_addSubtractor.ts).
+
 Multiply test cases can be found [here](../tree/main/ts/test/test_addMultiplier.ts).
 
 ## addSequentialAlways

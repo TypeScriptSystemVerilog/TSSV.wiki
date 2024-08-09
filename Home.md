@@ -46,6 +46,8 @@ Test cases can be found [here](../tree/main/ts/test/test_addSubmodule.ts).
 ||en|yes|string/Sig/Expr|The enable input of the register.|
 ||q|yes|string/Sig|The q or output of the register. If not declared a q will be created.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addRegister.ts).
+
 ## addRound
 
 |Parameter|Sub Parameters|Type|Description|

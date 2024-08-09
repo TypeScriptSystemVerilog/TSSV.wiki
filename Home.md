@@ -53,7 +53,7 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 ||rShift|string/Sig/number|Either a signal or constant to determine how much the input is to be shifted to the right bitwise.|
 |roundMode||string|Specific mantissa rounding modes. Modes will be explained below.|
 
-### Rounding Modes
+#### Rounding Modes
 
 |Mode|Default|Description|
 |----|-------|-----------|
@@ -62,3 +62,63 @@ Port A/B bit[n] out is X when A bit[n] and B bit[n] write at the same address re
 |rz||Round toward zero.|
 |rn||Round toward nearest even.|
 |rna|Round toward nearest and tie away from zero.|
+
+## addSaturate
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|in|string/Sig|Input to be saturated.|
+||out|string/Sig|Output that is the saturated input|
+|satMode||string|Saturation mode to be used. Modes will be explained below.|
+
+#### Saturation Modes
+
+|Mode|Default|Description|
+|----|-------|-----------|
+|simple||Leave the highest value available for lower amount of bits.|
+|balanced||Have the same maximum and minimum magnitude for the values.|
+|none||No saturation, bits will be cut off.|
+
+## addOperation
+
+Call either addMultiplier, addAdder, and addSubtractor.
+
+|Parameter|Type|Sub Parameters|Sub Type|Description|
+|---------|----|--------------|--------|-----------|
+|io|OperationIO|a|string/Sig/bigint|The first input for an operation.|
+|||b|string/Sig/bigint|The second input for an operation.|
+|||result|string/Sig|The result of doing an operation on the two inputs, if not provided one will be created.|
+
+## addSequentialAlways
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|clk|string/Sig|The clock input of the always block.|
+||reset|string/Sig|The rest input of the always block.|
+||outputs|Array of string or Sig|A list of the outputs of the always block.|
+|body||string|Verilog body of the always block.|
+
+## addCombAlways
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|inputs|Array of string or Sig|The sensitivity list, if not declared will have * for any signal changing.|
+||outputs|Array of string or Sig|A list of the outputs of the always block.|
+|body||string|Verilog body of the always block.|
+
+## addAssign
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|in|Expr|Input expression to be assigned to a variable.|
+||out|string/Sig|Signal to be assigned to.|
+
+## addMux
+
+|Parameter|Sub Parameters|Type|Description|
+|---------|--------------|----|-----------|
+|io|in|Array of string/Sig/Expr|Inputs for the multiplexer, signals to be used or selected.|
+||sel|string/Sig/Expr|The signal to be used to select cases in the multiplexer.|
+|default|string/Sig/Expr|default signal or expression to be slected if a case isn't met.|
+
+

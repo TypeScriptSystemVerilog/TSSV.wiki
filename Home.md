@@ -67,6 +67,8 @@ Test cases can be found [here](../tree/main/ts/test/test_addRegister.ts).
 |rn||Round toward nearest even.|
 |rna||Round toward nearest and tie away from zero.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addRound.ts).
+
 ## addSaturate
 
 |Parameter|Sub Parameters|Type|Description|
@@ -83,6 +85,8 @@ Test cases can be found [here](../tree/main/ts/test/test_addRegister.ts).
 |balanced||Have the same maximum and minimum magnitude for the values.|
 |none||No saturation, bits will be cut off.|
 
+Test cases can be found [here](../tree/main/ts/test/test_addSaturate.ts).
+
 ## addOperation
 
 Call either addMultiplier, addAdder, and addSubtractor.
@@ -92,6 +96,10 @@ Call either addMultiplier, addAdder, and addSubtractor.
 |io|OperationIO|a|string/Sig/bigint|The first input for an operation.|
 |||b|string/Sig/bigint|The second input for an operation.|
 |||result|string/Sig|The result of doing an operation on the two inputs, if not provided one will be created.|
+
+Add test cases can be found [here](../tree/main/ts/test/test_addAdder.ts).
+Subtract test cases can be found [here](../tree/main/ts/test/test_addSubtractor.ts).
+Multiply test cases can be found [here](../tree/main/ts/test/test_addMultiplier.ts).
 
 ## addSequentialAlways
 
